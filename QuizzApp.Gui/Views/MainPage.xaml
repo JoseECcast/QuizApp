@@ -11,14 +11,15 @@
             Grid.Column="0"
             ColumnDefinitions="Auto,*,Auto">
             <ImageButton
-                Source="arrow_left_nav_icon.png"/>
+                Source="arrow_left_nav_icon.png"
+                Clicked="OnPreviousQuestionButtonClicked"/>
             <Border
                Grid.Row="0"
                Grid.Column="1"
                 Stroke="Gray"
                 BackgroundColor="LightGray">
                 <Label
-                   Text="¿La península de Yucatán se encuentra al Norte de México?"
+                   Text="{Binding Path=TextoDeLaPregunta}"
                     VerticalOptions="Center"
                     HorizontalOptions="Center"
                     FontSize="Medium"
@@ -28,7 +29,8 @@
             <ImageButton
                 Grid.Row="0"
                 Grid.Column="2"
-                Source="arrow_right_nav_icon.png"/>
+                Source="arrow_right_nav_icon.png"
+                Clicked="OnNextQuestionButtonClicked"/>
         </Grid>
 
         <HorizontalStackLayout
@@ -38,16 +40,20 @@
             HorizontalOptions="Center">
             <Button
                 Text="Cierto"
-                VerticalOptions="Center"/>
+                VerticalOptions="Center"
+                Clicked="OnTrueButtonClicked"
+                TextColor="Black"/>
             <Button
                 Text="Falso"
-                VerticalOptions="Center"/>
+                VerticalOptions="Center"
+                Clicked="OnFlaseButtonClicked"
+                TextColor="Black"/>
 
         </HorizontalStackLayout>
         <Label
             Grid.Row="2"
             Grid.Column="0"
-            Text="¡Correcto!"
+            Text="{Binding Path=TextoDelResultado}"
             HorizontalOptions="Center"
             VerticalOptions="Center"
             FontSize="Medium"
