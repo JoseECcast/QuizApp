@@ -8,27 +8,7 @@ public partial class MainPage : ContentPage
 	public MainPage()
 	{
 		InitializeComponent();
-        _viewModel = new MainViewModel();
-		BindingContext = _viewModel;
+		BindingContext = new MainViewModel();
 	}
 
-    private void OnPreviousQuestionButtonClicked(object sender, EventArgs e)
-    {
-        _viewModel.IrAPreguntaAnterior();
-    }
-
-    private void OnNextQuestionButtonClicked(object sender, EventArgs e)
-    {
-        _viewModel.IrAPreguntaSiguiente();
-    }
-
-    private void OnTrueButtonClicked(object sender, EventArgs e)
-    {
-        _viewModel.VerificarRespuesta(true);
-    }
-
-    private void OnFlaseButtonClicked(object sender, EventArgs e)
-    {
-        _viewModel.VerificarRespuesta(false);
-    }
 }
