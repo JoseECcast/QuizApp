@@ -13,7 +13,7 @@
             ColumnDefinitions="Auto,*,Auto">
             <ImageButton
                 Source="arrow_left_nav_icon.png"
-                Command="{Binding Path=PreguntaAnteriorCommand}"
+                Command="{Binding Path=IrAPreguntaAnteriorCommand}"
                 />
             <Border
                Grid.Row="0"
@@ -32,7 +32,7 @@
                 Grid.Row="0"
                 Grid.Column="2"
                 Source="arrow_right_nav_icon.png"
-                Command="{Binding Path=PreguntaSiguienteCommand}"/>
+                Command="{Binding Path=IrAPreguntaSiguienteCommand}"/>
         </Grid>
 
         <HorizontalStackLayout
@@ -43,7 +43,7 @@
             <Button
                 Text="Cierto"
                 VerticalOptions="Center"
-                Command="{Binding Path=CiertoCommand}"
+                Command="{Binding Path=VerificarRespuestaCommand}"
                 TextColor="Black">
                 <Button.CommandParameter>
                     <system:Boolean>True</system:Boolean>
@@ -53,7 +53,7 @@
             <Button
                 Text="Falso"
                 VerticalOptions="Center"
-                Command="{Binding Path=FalsoCommand}"
+                Command="{Binding Path=VerificarRespuestaCommand}"
                 TextColor="Black"
                 >
                 <Button.CommandParameter>
